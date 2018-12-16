@@ -90,6 +90,6 @@ try:
 		httpd = SocketServer.TCPServer(("", 80), Handler)
 		print("HTTP server is running! Don't close this or GT will be unable to connect!")
 		httpd.serve_forever()
-except:
+    except:
 	print("Port 80 is probably already used? Try close anything what can be running there or try run this app as 
     Admin.") 
