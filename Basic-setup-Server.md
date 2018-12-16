@@ -17,5 +17,6 @@ Make sure to put file/folder needed listing below in same folder as server:
 
 Optional (no really needed)
 * Descriptions.txt
-  * 
+  * You can get from the link below
+  * https://github.com/NotDark/GrowtopiaItemDatabase/blob/master/GrowtopiaItemDatabase/Data/Descriptions.txt
  
