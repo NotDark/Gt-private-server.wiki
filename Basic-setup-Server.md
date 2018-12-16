@@ -24,10 +24,10 @@ Optional (no really needed)
 
 To start up 
 
-```javascript
- print("Server Launcher (c) Growtopia Noobs")
-addRed=False
-try:
+ 
+    print("Server Launcher (c) Growtopia Noobs")
+    addRed=False
+    try:
 	with open('C:\\Windows\\System32\\drivers\\etc\\hosts', 'r') as file:
 		if "127.0.0.1 growtopia1.com" in file.read():
 			print("Record growtopia1.com to localhost already found!")
@@ -39,7 +39,7 @@ try:
 			file.write('\r\n127.0.0.1 growtopia1.com')
 		print("Record growtopia1.com to localhost was added!")
 		file.close()
-except:
+    except:
 	print("Windows hosts failed... Trying linux version (Maybe wine?)")
 	try:
 		with open('\\etc\\hosts', 'r+') as file:
@@ -59,11 +59,11 @@ except:
 try:
 	import subprocess
 	subprocess.Popen([r"server.exe"])
-except:
+    except:
 	print("Server.exe not found? Move all files to same directory and relaunch or launch server.exe manually.")
-import sys
-httpd=None
-try:
+    import sys
+    httpd=None
+    try:
 	if sys.version_info[0] is 3:
 		import http.server
 		print("Launching HTTP server! (Python 3.x)")
@@ -91,4 +91,5 @@ try:
 		print("HTTP server is running! Don't close this or GT will be unable to connect!")
 		httpd.serve_forever()
 except:
-	print("Port 80 is probably already used? Try close anything what can be running there or try run this app as Admin.")```
+	print("Port 80 is probably already used? Try close anything what can be running there or try run this app as 
+    Admin.") 
